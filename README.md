@@ -39,9 +39,29 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
+### Step 1 - CAD File Design Considerations
+
+![Step 1 - CAD Design](step1_cad_design_considerations.png)
+
+### Step 2 - Coding of STL Files
+
+![Step 2 - STL Coding](step2_stl_file_coding.png)
+
+### Step 3 - Printing Orientation
+
+![Step 3 - Printing Orientation](step3_print_orientation.png)
+
+### Step 4 - Support Structure
+
+![Step 4 - Support Structure](step4_support_structure.png)
+
+### Step 5 - Slicing Methods
+
+![Step 5 - Slicing Methods](step5_slicing_methods.png)
+
+### Step 6 - Path Planning Patterns
+
+![Step 6 - Path Planning Patterns](step6_path_planning_patterns.png)
 
 ## Output:
 
