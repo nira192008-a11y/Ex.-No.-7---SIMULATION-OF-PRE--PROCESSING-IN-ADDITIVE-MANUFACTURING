@@ -41,29 +41,31 @@
 ## OUTPUT:
 ### Step 1 - CAD File Design Considerations
 
-![Step 1 - CAD Design](step1_cad_design_considerations.png)
+<img width="575" height="471" alt="image" src="https://github.com/user-attachments/assets/d2bb5e49-7ef2-4c4a-b288-75a963096cc4" />
+
 
 ### Step 2 - Coding of STL Files
+<img width="567" height="358" alt="image" src="https://github.com/user-attachments/assets/85788641-47c9-4865-9a14-566c0ad4dd0a" />
 
-![Step 2 - STL Coding](step2_stl_file_coding.png)
 
 ### Step 3 - Printing Orientation
+<img width="576" height="486" alt="image" src="https://github.com/user-attachments/assets/de211f56-d094-4015-8f25-ad89b49602b6" />
 
-![Step 3 - Printing Orientation](step3_print_orientation.png)
+
 
 ### Step 4 - Support Structure
+<img width="565" height="342" alt="image" src="https://github.com/user-attachments/assets/a4394faf-3e4c-4a90-9b0c-73f8965bd762" />
 
-![Step 4 - Support Structure](step4_support_structure.png)
 
 ### Step 5 - Slicing Methods
+<img width="552" height="425" alt="image" src="https://github.com/user-attachments/assets/bf4edfce-805e-4879-9586-c1a432e86c4d" />
 
-![Step 5 - Slicing Methods](step5_slicing_methods.png)
 
 ### Step 6 - Path Planning Patterns
+<img width="552" height="362" alt="image" src="https://github.com/user-attachments/assets/bed8b189-2601-4347-b664-ef6402227211" />
 
-![Step 6 - Path Planning Patterns](step6_path_planning_patterns.png)
 
-## Output:
+
 
 ### Name:NIRANJAN P
 ### Register Number:26006895
